@@ -27,7 +27,7 @@ jobs:
       - name: Baixar fontes abertas (idempotente)
         run: node scripts/import-public-data.mjs
       - name: Abrir PR se houve mudança
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: dados/atualizacao-semanal
           title: 'dados: atualização semanal das fontes abertas'
