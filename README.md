@@ -213,3 +213,8 @@ Stack: React 19, Vite 8, Tailwind 4 e TypeScript. O código foi gerado e editado
 - USP: [Seminário Nise da Silveira](https://edisciplinas.usp.br/pluginfile.php/5838326/mod_resource/content/1/Seminario%20Nise.pdf)
 - Marinha do Brasil: [Farol de Maceió recebe alunos](https://www.marinha.mil.br/com3dn/node/600) (19/05/2016) e [Visita ao Farol de Maceió](https://www.marinha.mil.br/com3dn/node/1650)
 - Tribuna do Sertão: [Projeto Circularte na Ufal](https://tribunadosertao.com.br/noticias/2025/08/19/710967-projeto-circularte-promove-atividades-de-danca-e-musica-na-ufal) (19/08/2025) e [Vozes da Rua no CIC da Ufal](https://www.tribunadosertao.com.br/alagoas/2026/05/26/908434-evento-vozes-da-rua-arte-resistencia-e-expressao-promove-encontro-entre-arte-urbana-cultura-e-universidade) (26/05/2026)
+
+
+## Relevância acadêmica e profissional
+
+Projeto de tecnologia cívica que conecta engenharia de software, acesso à informação cultural e experiência de usuário: um monumento físico torna-se ponto de acesso a um acervo digital, trilhas e informações acessíveis. O repositório integra decisões de arquitetura, modelagem de dados, autenticação opcional, testes e entregas incrementais, competências relacionadas à formação em Ciência da Computação da UFAL e a sistemas de dados aplicados ao serviço público. Os artefatos publicados e a documentação de metodologia tornam as escolhas rastreáveis; não se presume adoção institucional nem impacto quantitativo sem evidências.
